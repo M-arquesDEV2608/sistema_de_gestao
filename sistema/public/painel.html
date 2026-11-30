@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Painel - Clínica Veterinária SAEP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div><strong>Clínica Veterinária</strong> | Usuário logado: <span id="nomeUsuario"></span></div>
+        <nav>
+            <button onclick="mostrarAba('inicio')">Início</button>
+            <button onclick="mostrarAba('tutores')">Tutores</button>
+            <button onclick="mostrarAba('pets')">Pets</button>
+            <button onclick="mostrarAba('agendamentos')">Agendamentos</button>
+            <button class="btn-sair" onclick="sair()">Sair</button>
+        </nav>
+    </header>
+
+    <div class="container">
+        <div id="alerta" class="alerta sucesso" style="display:none;"></div>
+
+        <!-- ABA INICIO -->
+        <section id="aba-inicio" class="aba">
+            <h2>Painel Principal</h2>
+            <p>Bem-vindo(a), <strong id="boasVindasNome"></strong>! Escolha um dos módulos acima ou nos cartões abaixo:</p>
+            <div class="cards">
+                <div class="card">
+                    <h3>Tutores</h3>
+                    <p>Cadastro, busca e edição de tutores (CPF criptografado - LGPD).</p>
+                    <button onclick="mostrarAba('tutores')">Acessar Tutores</button>
+                </div>
+                <div class="card">
+                    <h3>Pets</h3>
+                    <p>Cadastro de animais vinculados a um tutor.</p>
+                    <button onclick="mostrarAba('pets')">Acessar Pets</button>
+                </div>
+                <div class="card">
+                    <h3>Agendamentos</h3>
+                    <p>Consultas ordenadas por mês e alteração de data.</p>
+                    <button onclick="mostrarAba('agendamentos')">Acessar Agendamentos</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABA TUTORES -->
+        <section id="aba-tutores" class="aba" style="display:none;">
+            <h2>Gerenciamento de Tutores</h2>
+            <form id="formTutor" class="form-linha">
+                <input type="text" id="tutorNome" placeholder="Nome do Tutor" required>
+                <input type="text" id="tutorCpf" placeholder="CPF (ex: 123.456.789-00)" required>
+                <input type="text" id="tutorTel" placeholder="Telefone" required>
+                <button type="submit">Cadastrar Tutor</button>
+            </form>
+            <hr>
+            <div class="form-linha">
+                <input type="text" id="termoBusca" placeholder="Buscar tutor por nome ou CPF...">
+                <button onclick="carregarTutores()">Buscar</button>
+                <button class="btn-sec" onclick="document.getElementById('termoBusca').value=''; carregarTutores()">Limpar</button>
+            </div>
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Nome</th>
+                        <th>CPF (Descriptografado)</th>
+                        <th>CPF no Banco (Criptografado)</th>
+                        <th>Telefone</th>
+                        <th>Ação</th>
+                    </tr>
+                </thead>
+                <tbody id="tabelaTutores"></tbody>
+            </table>
+        </section>
+
+        <!-- ABA PETS -->
+        <section id="aba-pets" class="aba" style="display:none;">
+            <h2>Gerenciamento de Pets</h2>
+            <form id="formPet" class="form-linha">
+                <input type="text" id="petNome" placeholder="Nome do Pet" required>
+                <input type="text" id="petEspecie" placeholder="Espécie (Cachorro, Gato...)" required>
+                <input type="text" id="petRaca" placeholder="Raça" required>
+                <select id="petTutor" required></select>
+                <button type="submit">Cadastrar Pet</button>
+            </form>
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Nome do Pet</th>
+                        <th>Espécie</th>
+                        <th>Raça</th>
+                        <th>Tutor Associado</th>
+                    </tr>
+                </thead>
+                <tbody id="tabelaPets"></tbody>
+            </table>
+        </section>
+
+        <!-- ABA AGENDAMENTOS -->
+        <section id="aba-agendamentos" class="aba" style="display:none;">
+            <h2>Gerenciamento de Agendamentos (Ordenado por Mês)</h2>
+            <form id="formAgendamento" class="form-linha">
+                <select id="agPet" required></select>
+                <input type="datetime-local" id="agData" required>
+                <input type="text" id="agObs" placeholder="Observação / Motivo" required>
+                <button type="submit">Agendar</button>
+            </form>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Mês</th>
+                        <th>Data / Hora</th>
+                        <th>Dados do Pet</th>
+                        <th>Dados do Tutor</th>
+                        <th>Observação</th>
+                        <th>Atualizar Data</th>
+                    </tr>
+                </thead>
+                <tbody id="tabelaAgendamentos"></tbody>
+            </table>
+        </section>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

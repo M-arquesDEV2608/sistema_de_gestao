@@ -1,0 +1,15 @@
+{
+  "name": "clinica-veterinaria-saep",
+  "version": "1.0.0",
+  "description": "Sistema de Clínica Veterinária - SAEP",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "seed": "node seed.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "sqlite3": "^5.1.7",
+    "dotenv": "^16.4.5"
+  }
+}

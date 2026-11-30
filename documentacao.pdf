@@ -1,0 +1,233 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 4118
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F2 14 Tf 16.8 TL ET
+BT 1 0 0 1 266.9078 791.8898 Tm (ANEXO 1) Tj T* ET
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 50 761.8898 Tm (Estudante: ) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 115 761.8898 Tm (Arthur Marques Duarte Silva) Tj T* ET
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 50 741.8898 Tm (Data: ) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 85 741.8898 Tm (24/11/2026) Tj T* ET
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 50 721.8898 Tm (N\372mero da prova: ) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 150 721.8898 Tm (21b23cdb8458aaca04fa6433dfacf177) Tj T* ET
+BT /F2 12 Tf 14.4 TL ET
+BT 1 0 0 1 50 681.8898 Tm (ENTREGA 01: Documenta\347\343o de software) Tj T* ET
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 50 661.8898 Tm (1.1 Preencha a tabela dos requisitos funcionais do sistema) Tj T* ET
+q
+1 0 0 1 50 417.8898 cm
+q
+.827451 .827451 .827451 rg
+n 0 229 495 -24 re f*
+.960784 .960784 .960784 rg
+n 0 205 495 -24 re f*
+0 0 0 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 166.09 213 Tm (Requisitos Funcionais do Sistema) Tj T* ET
+BT 1 0 0 1 17.5 189 Tm (ID) Tj T* ET
+BT 1 0 0 1 89.72 189 Tm (Requisito) Tj T* ET
+BT 1 0 0 1 313.6 189 Tm (Descri\347\343o) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 6 154.5 Tm (RF01) Tj T* ET
+q
+1 0 0 1 51 153 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 9 Tf 11 TL (Autentica\347\343o de Usu\341rio) Tj T* ET
+Q
+Q
+q
+1 0 0 1 186 142 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 24 Tm /F1 9 Tf 11 TL (Permitir login com valida\347\343o de credenciais, exibi\347\343o de erro em caso de) Tj T* (falha e expira\347\343o autom\341tica da sess\343o por tempo de inatividade \(15) Tj T* (minutos\).) Tj T* ET
+Q
+Q
+BT 1 0 0 1 6 115 Tm (RF02) Tj T* ET
+q
+1 0 0 1 51 113.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 9 Tf 11 TL (Tela Principal e Navega\347\343o) Tj T* ET
+Q
+Q
+q
+1 0 0 1 186 108 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13 Tm /F1 9 Tf 11 TL (Exibir o nome do usu\341rio logado, fornecer menu de acesso aos m\363dulos) Tj T* (\(Tutores, Pets, Agendamentos\) e op\347\343o de sair \(logout\).) Tj T* ET
+Q
+Q
+BT 1 0 0 1 6 81 Tm (RF03) Tj T* ET
+q
+1 0 0 1 51 79.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 9 Tf 11 TL (Gerenciamento de Tutores) Tj T* ET
+Q
+Q
+q
+1 0 0 1 186 74 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13 Tm /F1 9 Tf 11 TL (Permitir cadastrar, listar, buscar por termo e editar tutores, armazenando o) Tj T* (CPF de forma criptografada no banco de dados \(LGPD\).) Tj T* ET
+Q
+Q
+BT 1 0 0 1 6 47 Tm (RF04) Tj T* ET
+q
+1 0 0 1 51 45.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 9 Tf 11 TL (Gerenciamento de Pets) Tj T* ET
+Q
+Q
+q
+1 0 0 1 186 40 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13 Tm /F1 9 Tf 11 TL (Permitir o cadastro e a listagem de pets, exigindo a associa\347\343o obrigat\363ria) Tj T* (a um tutor previamente cadastrado.) Tj T* ET
+Q
+Q
+BT 1 0 0 1 6 13 Tm (RF05) Tj T* ET
+q
+1 0 0 1 51 6 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13 Tm /F1 9 Tf 11 TL (Gerenciamento de) Tj T* (Agendamentos) Tj T* ET
+Q
+Q
+q
+1 0 0 1 186 6 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13 Tm /F1 9 Tf 11 TL (Permitir cadastrar, listar \(ordenados por m\352s, trazendo dados completos do) Tj T* (tutor e do pet\) e atualizar a data de agendamentos.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+0 0 0 RG
+1 w
+n 0 229 m 495 229 l S
+n 0 0 m 495 0 l S
+n 0 0 m 0 229 l S
+n 495 0 m 495 229 l S
+n 0 205 m 495 205 l S
+n 0 181 m 495 181 l S
+n 0 136 m 495 136 l S
+n 0 102 m 495 102 l S
+n 0 68 m 495 68 l S
+n 0 34 m 495 34 l S
+n 45 0 m 45 205 l S
+n 180 0 m 180 205 l S
+Q
+Q
+Q
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 50 377.8898 Tm (1.2 Preencha os requisitos de infraestrutura) Tj T* ET
+BT 1 0 0 1 50 352.8898 Tm (SGBD Utilizado: ) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 140 352.8898 Tm (SQLite \(saep.db\) / SQL Padr\343o) Tj T* ET
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 50 332.8898 Tm (Vers\343o: ) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 98 332.8898 Tm (3.x) Tj T* ET
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 50 302.8898 Tm (Linguagem de Programa\347\343o: ) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 205 302.8898 Tm (JavaScript \(Node.js / Express\) / HTML5 / CSS3) Tj T* ET
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 50 282.8898 Tm (Vers\343o: ) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 98 282.8898 Tm (Node.js 20+ / Express 4.x) Tj T* ET
+ 
+
+endstream
+endobj
+6 0 obj
+<<
+/F1 7 0 R
+/F2 8 0 R
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000113 00000 n 
+0000000162 00000 n 
+0000000361 00000 n 
+0000004531 00000 n 
+0000004572 00000 n 
+0000004679 00000 n 
+trailer
+<<
+/Size 9
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+4791
+%%EOF
